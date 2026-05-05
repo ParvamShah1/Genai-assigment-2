@@ -1,0 +1,25 @@
+{
+  "name": "ai-agent-cli",
+  "version": "1.0.0",
+  "description": "AI Agent CLI Tool - Conversational terminal agent that generates websites",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "cli",
+    "web-clone"
+  ],
+  "author": "Parvam Shah",
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^1.52.0",
+    "chalk": "^5.6.2",
+    "dotenv": "^17.4.2",
+    "ora": "^9.4.0",
+    "readline": "^1.3.0"
+  }
+}
